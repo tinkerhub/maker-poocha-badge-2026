@@ -43,6 +43,12 @@ input{accent-color:#1b7f35;width:22px;height:22px;margin:0;flex:none;vertical-al
 .step h3{font-size:28px}.step svg{background:light-dark(transparent,#d3e6d9);border-radius:14px}.done{display:inline-flex;gap:10px;align-items:center;font-weight:700;background:var(--soft);padding:11px 18px 11px 13px;border-radius:99px;cursor:pointer}
 .sign{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:34px;align-items:center}.sign svg{background:light-dark(transparent,#d3e6d9)}.sign li{margin-bottom:.5em}.tag{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font:800 32px/1.2 "Baloo Chettan 2",system-ui}.tag .btn{border:0;font:700 16px/1.4 system-ui;cursor:pointer}.soc{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.soc li{margin:0;background:var(--soft);border-radius:12px;padding:11px 15px 5px}.soc a{display:block;width:fit-content;padding:7px 0;overflow-wrap:anywhere}.soc b{display:block}
 .two{background:#fff;color:#14181d;padding:14px 14px 4px!important}.code{display:flex;flex-wrap:wrap;gap:2px 11px;margin:4px 0 14px!important;font-size:15px;font-weight:600}.code span{white-space:nowrap}.code i{display:inline-block;width:13px;height:13px;border-radius:3px;margin-right:5px;vertical-align:-1px;border:1px solid #0003}.quick{background:var(--bg);border-radius:14px;padding:14px 20px;margin:20px 0}.quick p{max-width:none;margin:0 0 4px}.warn{background:light-dark(#ffe1dc,#5a1a14);border:2px solid light-dark(#c8321f,#ff8b7a);border-radius:12px;padding:13px 16px}
+.reader{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center;background:var(--bg);border-radius:16px;padding:22px;margin:20px 0}.reader[hidden]{display:none}
+.reader button{font:650 16px/1.4 system-ui;color:var(--ink);background:var(--soft);border:2px solid transparent;border-radius:12px;padding:10px 16px;cursor:pointer}.reader button[aria-pressed=true]{border-color:var(--link)}
+.wheels{display:flex;gap:8px}.wheels>div{flex:1;text-align:center;font-size:14px;font-weight:650}
+.wheel{position:relative;height:132px;overflow-y:scroll;scroll-snap-type:y mandatory;scrollbar-width:none;background:var(--soft);border-radius:12px;padding:44px 0;margin-top:4px;-webkit-mask:linear-gradient(#0005 33%,#000 33% 67%,#0005 67%);mask:linear-gradient(#0005 33%,#000 33% 67%,#0005 67%)}.wheel::-webkit-scrollbar{display:none}
+.wheel div{height:44px;scroll-snap-align:center;display:flex;align-items:center;justify-content:center;border:3px solid var(--soft);border-radius:12px;cursor:pointer}
+.read{background:#fff;color:#14181d;border-radius:14px;padding:16px}.read .big{margin-top:12px}.read #rmsg{margin:0;min-height:4.7em}
 .zoom{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.zoom svg{border-radius:12px}figure{margin:0}figcaption{font-size:15px;margin-top:6px}
 .note{background:var(--warn);border-radius:12px;padding:13px 16px}.mode{display:flex;flex-wrap:wrap;gap:10px;border:0;padding:0;margin:0 0 1em}
 .mode label{display:flex;gap:9px;align-items:center;background:var(--soft);border-radius:12px;padding:11px 15px;font-weight:650;cursor:pointer}
@@ -53,7 +59,7 @@ dt{font-weight:700;font-size:18px}dd{margin:2px 0 16px}
 .mo-a,.mo-s{display:none}.alt .mo-a,.sync .mo-s{display:block}
 footer{background:var(--pcb);color:#fbfaf4;padding:32px 0}footer a{color:#f3cd78}
 .row{display:flex;flex-wrap:wrap;gap:10px}.btn.alt2{background:none;color:#0a2e1d!important;box-shadow:inset 0 0 0 2px #0a2e1d}.cases{align-items:start}.cases img{border-radius:14px 14px 0 0}.cases .btn{margin-top:4px}
-@media screen and (max-width:820px){header .w,.step,.sign,.g3,.g2{grid-template-columns:minmax(0,1fr)}.kit{grid-template-columns:1fr 1fr}.kit li:first-child{grid-column:1/-1}.soc{grid-template-columns:minmax(0,1fr)}.pick{grid-template-columns:minmax(0,1fr)}.pick svg{max-width:300px}header svg{max-width:300px}section{padding:38px 0}.step{gap:18px}.step>div:first-child{max-width:460px}}
+@media screen and (max-width:820px){header .w,.step,.sign,.g3,.g2,.reader{grid-template-columns:minmax(0,1fr)}.kit{grid-template-columns:1fr 1fr}.kit li:first-child{grid-column:1/-1}.soc{grid-template-columns:minmax(0,1fr)}.pick{grid-template-columns:minmax(0,1fr)}.pick svg{max-width:300px}header svg{max-width:300px}section{padding:38px 0}.step{gap:18px}.step>div:first-child{max-width:460px}}
 @media(prefers-reduced-motion:reduce){.m .eye{animation:none}html{scroll-behavior:auto}}
 .po{display:none}
 @page{size:A4;margin:11mm 12mm}
@@ -155,7 +161,15 @@ footer{background:none;color:inherit;padding:4mm 0 0;font-size:9pt}a,header a,fo
 </div>
 <div class="quick"><p><b>Four stripes? Check the 3rd:</b> yellow is 100 kΩ, red is 1 kΩ, orange is 22 kΩ.</p>
 <p><b>Five stripes? Check the 4th:</b> orange is 100 kΩ, brown is 1 kΩ, red is 22 kΩ.</p></div>
-<p>Not sure? Measure it with a multimeter before you solder. Once sorted, resistors have no direction: either leg can go in either hole.</p>
+<div id="reader" class="reader noprint" hidden>
+<div><h3>Resistor reader</h3>
+<p>Scroll each stripe until the picture matches your resistor. Leave out the last stripe on the right.</p>
+<div class="mode" role="group" aria-label="Number of stripes"><button type="button" data-n="4">4 stripes</button><button type="button" data-n="5">5 stripes</button></div>
+<div id="wheels" class="wheels"></div></div>
+<div class="read"><svg viewBox="-130 -28 260 56" aria-hidden="true"><use href="#lead"/><use id="rbody" href="#dog"/><g id="rbands" clip-path="url(#dc)"></g><use href="#dog" fill="url(#sh)"/></svg>
+<div role="status"><p class="big" id="rval"></p><p id="rmsg"></p></div></div>
+</div>
+<p class="note"><b>Check every resistor before you solder it.</b> Read its stripes, or measure it with a multimeter. A wrong one is hard to remove. Either leg can go in either hole.</p>
 </div></section>
 
 <section id="polarity" class="pb"><div class="w">
@@ -215,7 +229,7 @@ footer{background:none;color:inherit;padding:4mm 0 0;font-size:9pt}a,header a,fo
 <article class="step"><div><svg viewBox="0 0 40 40" role="img" aria-label="Back of the board: 100 k in R1 and R2, 1 k in R3 and R4, 22 k in R5"><use href="#back"/><use href="#pR"/><g font-size="1.55" font-weight="700" fill="#fff" stroke="#b3124f" stroke-width=".75" paint-order="stroke" stroke-linejoin="round"><text x="39.2" y="12.6" text-anchor="end">R5 22k</text><text x="30.9" y="23" text-anchor="end">R3 1k</text><text x="39.6" y="32.8" text-anchor="end">R1 100k</text><text x="9.2" y="23">R4 1k</text><text x=".5" y="32.8">R2 100k</text></g></svg></div>
 <div><h3><span class="n">3</span>Add the five resistors</h3>
 <ul><li><b>100 kΩ</b> in <b>R1</b> and <b>R2</b>, near the outer edges</li><li><b>1 kΩ</b> in <b>R3</b> and <b>R4</b>, just inside those</li><li><b>22 kΩ</b> in <b>R5</b>, below the ear with the keyring hole</li></ul>
-<p><a href="#resistors">Check the stripes</a> of each one before you solder it.</p>
+<p class="note"><b>Check each value before you solder.</b> Use the <a href="#resistors">stripe guide</a> or a multimeter.</p>
 <p>Bend both legs down right beside the body, push them in from the back, and solder on the front. They fit either way round.</p>
 <p>If one is too long to lie flat, stand it on one end and fold the other leg down.</p>
 <label class="done"><input type="checkbox" id="s2"> Done</label></div></article>
@@ -324,6 +338,47 @@ footer{background:none;color:inherit;padding:4mm 0 0;font-size:9pt}a,header a,fo
     setTimeout(()=>e.target.textContent='Copy hashtag',2500);
   };
   draw();
+}
+{ // Resistor reader: one scroll wheel per stripe; the tolerance stripe (last one) is fixed
+  const $=i=>document.getElementById(i),H=44;
+  const C={black:'#15181c',brown:'#7a3d1c',red:'#c3201f',orange:'#f07c12',yellow:'#f2d51f',green:'#2f9e44',blue:'#2563c9',violet:'#7b3fb5',grey:'#8a8f96',white:'#f6f6f6',gold:'#a87b1c',silver:'#c3c8ce'};
+  const names=Object.keys(C),digits=names.slice(0,10),mult=[...names.slice(0,7),'gold','silver'];
+  const KIT={100000:'R1 or R2',1000:'R3 or R4',22000:'R5'};
+  const BACK={'brown orange black black':'100 kΩ','brown brown black black':'1 kΩ','brown red black red':'22 kΩ'};
+  let n,picked;
+  const ohms=v=>v>=1e6?+(v/1e6).toPrecision(4)+' MΩ':v>=1e3?+(v/1e3).toPrecision(4)+' kΩ':+v.toPrecision(4)+' Ω';
+  const show=()=>{
+    const xs=n===4?[-34,-16,3,34]:[-36,-20,-4,12,36],last=n===4?'gold':'brown';
+    $('rbody').setAttribute('fill',n===4?'#dcbc8c':'#6db4e2');
+    $('rbands').innerHTML=[...picked,last].map((c,i)=>`<path d="M${xs[i]}-22V22" stroke="${C[c]}" stroke-width="${n===4?8:7}"/>`).join('');
+    const m=picked.at(-1),e=m==='gold'?-1:m==='silver'?-2:names.indexOf(m);
+    const v=Math.round(+picked.slice(0,-1).map(c=>names.indexOf(c)).join('')*10**(e+2))/100,back=n===5&&BACK[picked.join(' ')];
+    $('rval').textContent=ohms(v);
+    $('rmsg').textContent=KIT[v]?`In your kit. It goes in ${KIT[v]}.`:back?`Not in this kit. You may be reading it backwards: turn it around and it should be ${back}.`:'Not in this kit. Check the colours again, or measure it with a multimeter.';
+  };
+  const build=k=>{
+    n=k;picked=k===4?['brown','black','yellow']:['brown','black','black','orange'];
+    document.querySelectorAll('#reader button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.n===k));
+    $('wheels').replaceChildren(...picked.map((start,i)=>{
+      const list=i===k-2?mult:i?digits:digits.slice(1),box=document.createElement('div'),w=document.createElement('div');
+      box.textContent=`Stripe ${i+1}`;w.className='wheel';w.tabIndex=0;
+      const set=(a,v)=>w.setAttribute(a,v);
+      set('role','spinbutton');set('aria-label',`Stripe ${i+1} colour`);set('aria-valuemin',0);set('aria-valuemax',list.length-1);
+      w.innerHTML=list.map(c=>`<div style="background:${C[c]};color:${/yellow|white|silver|orange/.test(c)?'#14181d':'#fff'}">${c}</div>`).join('');
+      const mark=j=>{set('aria-valuenow',j);set('aria-valuetext',list[j])};
+      const at=()=>Math.max(0,Math.min(list.length-1,Math.round(w.scrollTop/H)));
+      const go=j=>{w.scrollTop=Math.max(0,Math.min(list.length-1,j))*H};
+      w.onscroll=()=>{if(!w.isConnected)return;const j=at();if(list[j]!==picked[i]){picked[i]=list[j];mark(j);show()}};
+      w.onclick=e=>{const j=[...w.children].indexOf(e.target);if(j>=0)go(j)};
+      w.onkeydown=e=>{const j={ArrowDown:at()+1,ArrowUp:at()-1,Home:0,End:list.length-1}[e.key];if(j!==undefined){e.preventDefault();go(j)}};
+      mark(list.indexOf(start));box.append(w);w.start=()=>go(list.indexOf(start));
+      return box;
+    }));
+    document.querySelectorAll('.wheel').forEach(w=>w.start());
+    show();
+  };
+  document.querySelectorAll('#reader button').forEach(b=>b.onclick=()=>build(+b.dataset.n));
+  $('reader').hidden=false;build(4);
 }
 </script>
 </body>
