@@ -77,7 +77,7 @@ footer{background:none;color:inherit;padding:4mm 0 0;font-size:9pt}a,header a,fo
 }
 </style>
 </head>
-<body class="alt" data-led="red">
+<body class="alt">
 
 <!-- Shared drawings. Parts are drawn once here and reused. Board overlays use millimetres, as on the PCB (40 x 40). -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -129,16 +129,16 @@ footer{background:none;color:inherit;padding:4mm 0 0;font-size:9pt}a,header a,fo
 <li><label><svg viewBox="-130 -50 260 100"><use href="#r22"/></svg><span><input type="checkbox" id="k3"> <b>1 × 22 kΩ</b><br><small>tan resistor: R5</small></span></label></li>
 <li><label><svg viewBox="-208 -50 416 160"><use href="#cap"/></svg><span><input type="checkbox" id="k4"> <b>2 × 10 µF</b><br><small>capacitor: C1, C2</small></span></label></li>
 <li><label><svg viewBox="-208 -46 416 160"><use href="#tr"/></svg><span><input type="checkbox" id="k5"> <b>2 × BC547</b><br><small>transistor: Q1, Q2</small></span></label></li>
-<li><label><svg viewBox="-208 -46 416 160"><use href="#led"/></svg><span><input type="checkbox" id="k6"> <b>2 × LED</b><br><small>the eyes: red, green or blue</small></span></label></li>
+<li><label><svg viewBox="-208 -46 416 160"><use href="#led"/></svg><span><input type="checkbox" id="k6"> <b>2 × LED</b><br><small>the eyes: green, red or blue</small></span></label></li>
 <li><label><svg viewBox="-156 -54 312 120"><use href="#sw"/></svg><span><input type="checkbox" id="k7"> <b>1 × slide switch</b><br><small>SW1</small></span></label></li>
 <li><label><svg viewBox="-156 -60 312 120"><use href="#hold"/></svg><span><input type="checkbox" id="k8"> <b>1 × battery holder</b><br><small>BT1, plus a CR2032 cell</small></span></label></li>
 </ul>
 <p>You also need a soldering iron, solder, side cutters and safety glasses.</p>
 <div class="pick"><svg class="m" viewBox="8 9 24 12" role="img" aria-label="Cat eyes blinking in the colour you picked"><use href="#front"/><circle class="eye e1" cx="13" cy="15.6" r="2.5"/><circle class="eye e2" cx="27" cy="15.6" r="2.5"/></svg>
 <div><h3>Pick your eye colour</h3>
-<fieldset class="mode" aria-label="LED colour"><label><input type="radio" name="led" id="red" checked><i style="background:#ff4438"></i> Red</label><label><input type="radio" name="led" id="green"><i style="background:#3dd65f"></i> Green</label><label><input type="radio" name="led" id="blue"><i style="background:#43a0ff"></i> Blue</label></fieldset>
+<fieldset class="mode" aria-label="LED colour"><label><input type="radio" name="led" id="green" checked><i style="background:#3dd65f"></i> Green</label><label><input type="radio" name="led" id="red"><i style="background:#ff4438"></i> Red</label><label><input type="radio" name="led" id="blue"><i style="background:#43a0ff"></i> Blue</label></fieldset>
 <p>Take two LEDs of the same colour. They all fit the same way: long leg is +.</p>
-<p class="note" id="bluenote"><b>Red and green work best.</b> Blue needs almost the full 3 V of the coin cell, so it may look dim, blink faster, or not blink at all. Try blue on a test badge before you solder it.</p></div></div>
+<p class="note" id="bluenote"><b>Green and red work best.</b> Blue needs almost the full 3 V of the coin cell, so it may look dim, blink faster, or not blink at all. Try blue on a test badge before you solder it.</p></div></div>
 </div></section>
 
 <section id="resistors" style="background:var(--soft)"><div class="w">
@@ -277,7 +277,7 @@ footer{background:none;color:inherit;padding:4mm 0 0;font-size:9pt}a,header a,fo
 <dl>
 <div><dt>Nothing lights up</dt><dd>Try the switch the other way. Check that the battery's + side faces you and the holder's + pin is at the top. Then reheat the switch and holder joints.</dd></div>
 <div><dt>One eye stays dark</dt><dd>That LED is probably backwards. Its long leg should be in the right-hand hole. If it's the right eye, also check the solder blob from step 1.</dd></div>
-<div><dt>Blue eyes are dim or don't blink</dt><dd>Blue LEDs need almost the full 3 V. Try a fresh battery first. If that doesn't help, change both LEDs to red or green.</dd></div>
+<div><dt>Blue eyes are dim or don't blink</dt><dd>Blue LEDs need almost the full 3 V. Try a fresh battery first. If that doesn't help, change both LEDs to green or red.</dd></div>
 <div><dt>Eyes stay lit and don't blink</dt><dd>Check that only two pads are joined in step 1. Then check the + leg of C1 and C2, and the flat faces of Q1 and Q2.</dd></div>
 <div><dt>It blinks far too fast or too slow</dt><dd>A resistor may be in the wrong place. R1 and R2 must be the green ones.</dd></div>
 <div><dt>Eyes are lit for different lengths of time</dt><dd>That's normal. In ALT mode, one eye is lit for about 0.4 seconds and the other for about 0.7.</dd></div>
@@ -285,7 +285,7 @@ footer{background:none;color:inherit;padding:4mm 0 0;font-size:9pt}a,header a,fo
 <div><h2>Battery safety</h2>
 <p class="note"><b>Keep coin cells away from small children.</b> A swallowed cell can cause serious internal burns within hours. If you think someone has swallowed one, get medical help immediately.</p>
 <h3>How long does the battery last?</h3>
-<p>With red or green LEDs, a fresh CR2032 should blink for <b>about a week non-stop</b>, or about <b>3 weeks at 8 hours a day</b>. SYNC lasts a little longer than ALT. The eyes get dimmer as the battery runs down.</p>
+<p>With green or red LEDs, a fresh CR2032 should blink for <b>about a week non-stop</b>, or about <b>3 weeks at 8 hours a day</b>. SYNC lasts a little longer than ALT. The eyes get dimmer as the battery runs down.</p>
 <p>Switch the badge off when you're not wearing it: that disconnects the battery completely. These times are estimates, and cheap or old cells won't last as long.</p>
 <div class="noprint"><h3>Curious how it works?</h3>
 <p>Two transistors keep switching each other off. This is ALT mode, slowed down about six times:</p>
