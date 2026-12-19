@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Build your Maker Poocha badge</title>
-<meta name="description" content="Illustrated assembly guide for the Maker Poocha cat badge: find your resistors by colour, get the polarity right and solder it in seven steps.">
+<meta name="description" content="Illustrated assembly guide for the Maker Poocha cat badge: find your resistors by their stripes, get the polarity right and solder it in seven steps.">
 <meta property="og:title" content="Build your Maker Poocha badge">
 <meta property="og:description" content="Illustrated soldering guide for the Maker Poocha cat badge.">
 <link rel="icon" href="images/board-front.svg">
@@ -42,6 +42,7 @@ input{accent-color:#1b7f35;width:22px;height:22px;margin:0;flex:none;vertical-al
 .step .n{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--gold);color:#0a2e1d;font:800 23px/1 "Baloo Chettan 2",system-ui;margin-right:10px}
 .step h3{font-size:28px}.step svg{background:light-dark(transparent,#d3e6d9);border-radius:14px}.done{display:inline-flex;gap:10px;align-items:center;font-weight:700;background:var(--soft);padding:11px 18px 11px 13px;border-radius:99px;cursor:pointer}
 .sign{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:34px;align-items:center}.sign svg{background:light-dark(transparent,#d3e6d9)}.sign li{margin-bottom:.5em}.tag{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font:800 32px/1.2 "Baloo Chettan 2",system-ui}.tag .btn{border:0;font:700 16px/1.4 system-ui;cursor:pointer}.soc{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.soc li{margin:0;background:var(--soft);border-radius:12px;padding:11px 15px 5px}.soc a{display:block;width:fit-content;padding:7px 0;overflow-wrap:anywhere}.soc b{display:block}
+.two{background:#fff;color:#14181d;padding:14px 14px 4px!important}.code{display:flex;flex-wrap:wrap;gap:2px 11px;margin:4px 0 14px!important;font-size:15px;font-weight:600}.code span{white-space:nowrap}.code i{display:inline-block;width:13px;height:13px;border-radius:3px;margin-right:5px;vertical-align:-1px;border:1px solid #0003}.quick{background:var(--bg);border-radius:14px;padding:14px 20px;margin:20px 0}.quick p{max-width:none;margin:0 0 4px}.warn{background:light-dark(#ffe1dc,#5a1a14);border:2px solid light-dark(#c8321f,#ff8b7a);border-radius:12px;padding:13px 16px}
 .zoom{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.zoom svg{border-radius:12px}figure{margin:0}figcaption{font-size:15px;margin-top:6px}
 .note{background:var(--warn);border-radius:12px;padding:13px 16px}.mode{display:flex;flex-wrap:wrap;gap:10px;border:0;padding:0;margin:0 0 1em}
 .mode label{display:flex;gap:9px;align-items:center;background:var(--soft);border-radius:12px;padding:11px 15px;font-weight:650;cursor:pointer}
@@ -65,7 +66,7 @@ h1{font-size:24pt}h2{font-size:17pt}h3,.step h3{font-size:14.5pt}p,ul,ol{margin-
 nav,.btn,.noprint,.mode{display:none!important}.po{display:block}
 header{background:none}header .w{grid-template-columns:1fr 44mm 27mm;gap:6mm;padding:0}header svg{max-width:44mm}.qr{width:27mm}
 .kit{gap:2mm;margin-bottom:2mm}.kit label{padding:1.5mm 2mm;grid-template-columns:20mm 1fr;line-height:1.2;align-items:center}.kit svg,.pic>svg{border:1px solid #d3e2d8}
-.kit small,figcaption{font-size:9pt}.g{gap:4mm}.pic>div{padding:3mm 4mm}.big{font-size:17pt}.pick{display:block;margin-top:1mm}.pick>svg{display:none}
+.kit small,figcaption{font-size:9pt}.g{gap:4mm}.pic>div{padding:2mm 3mm}.two{padding:2mm 3mm 0!important;border:1px solid #d3e2d8;border-radius:5mm 5mm 0 0}.code{font-size:7pt;margin:0 0 1mm!important;gap:0 1.2mm;flex-wrap:nowrap}.code i{width:1.7mm;height:1.7mm;margin-right:.5mm}.two{padding:2mm 2mm 0!important}.why,.cnt{display:none}.quick{padding:1mm 0;margin:1mm 0}.warn{padding:2mm 3.5mm;break-inside:avoid}.big{font-size:17pt}.pick{display:block;margin-top:1mm}.pick>svg{display:none}
 .card,.note,.step,.kit li,figure,dl>div{break-inside:avoid}h2,h3{break-after:avoid}
 .step{grid-template-columns:46mm 1fr;gap:7mm;padding:3mm 0;border-width:1px}.step svg.m{display:none}
 .step .n{width:8mm;height:8mm;font-size:13pt;margin-right:2mm}.done{background:none;padding:0}.note{padding:2mm 3.5mm}
@@ -85,9 +86,12 @@ footer{background:none;color:inherit;padding:4mm 0 0;font-size:9pt}a,header a,fo
 <path id="dog" d="M-50 0C-50-15-44-20-36-20S-24-15-18-15H18C24-15 28-20 36-20S50-15 50 0 44 20 36 20 24 15 18 15H-18C-24 15-28 20-36 20S-50 15-50 0Z"/>
 <clipPath id="dc"><use href="#dog"/></clipPath>
 <g id="lead"><path d="M-118 0H118" stroke="#9aa1a9" stroke-width="4.5"/></g>
-<g id="r22"><use href="#lead"/><use href="#dog" fill="#dcbc8c"/><g clip-path="url(#dc)"><path d="M-34-22V22M-16-22V22" stroke="#c3201f" stroke-width="8"/><path d="M3-22V22" stroke="#f07c12" stroke-width="8"/><path d="M34-22V22" stroke="#a87b1c" stroke-width="8"/></g><use href="#dog" fill="url(#sh)"/></g>
-<g id="r1k"><use href="#lead"/><use href="#dog" fill="#6db4e2"/><g clip-path="url(#dc)"><path d="M-36-22V22M12-22V22M36-22V22" stroke="#8a4320" stroke-width="7"/><path d="M-20-22V22M-4-22V22" stroke="#15181c" stroke-width="7"/></g><use href="#dog" fill="url(#sh)"/></g>
-<g id="r100"><use href="#lead"/><use href="#dog" fill="#6f9c8b"/><g clip-path="url(#dc)"><path d="M-34-22V22" stroke="#7a3d1c" stroke-width="8"/><path d="M-16-22V22" stroke="#15181c" stroke-width="8"/><path d="M3-22V22" stroke="#f2d51f" stroke-width="8"/><path d="M34-22V22" stroke="#b58a25" stroke-width="8"/></g><use href="#dog" fill="url(#sh)"/></g>
+<g id="r22"><use href="#lead"/><use href="#dog" fill="#dcbc8c"/><g clip-path="url(#dc)" stroke-width="8"><path d="M-34-22V22" stroke="#c3201f"/><path d="M-16-22V22" stroke="#c3201f"/><path d="M3-22V22" stroke="#f07c12"/><path d="M34-22V22" stroke="#a87b1c"/></g><use href="#dog" fill="url(#sh)"/></g>
+<g id="r22b"><use href="#lead"/><use href="#dog" fill="#6db4e2"/><g clip-path="url(#dc)" stroke-width="7"><path d="M-36-22V22" stroke="#c3201f"/><path d="M-20-22V22" stroke="#c3201f"/><path d="M-4-22V22" stroke="#15181c"/><path d="M12-22V22" stroke="#c3201f"/><path d="M36-22V22" stroke="#7a3d1c"/></g><use href="#dog" fill="url(#sh)"/></g>
+<g id="r1k"><use href="#lead"/><use href="#dog" fill="#dcbc8c"/><g clip-path="url(#dc)" stroke-width="8"><path d="M-34-22V22" stroke="#7a3d1c"/><path d="M-16-22V22" stroke="#15181c"/><path d="M3-22V22" stroke="#c3201f"/><path d="M34-22V22" stroke="#a87b1c"/></g><use href="#dog" fill="url(#sh)"/></g>
+<g id="r1kb"><use href="#lead"/><use href="#dog" fill="#6db4e2"/><g clip-path="url(#dc)" stroke-width="7"><path d="M-36-22V22" stroke="#7a3d1c"/><path d="M-20-22V22" stroke="#15181c"/><path d="M-4-22V22" stroke="#15181c"/><path d="M12-22V22" stroke="#7a3d1c"/><path d="M36-22V22" stroke="#7a3d1c"/></g><use href="#dog" fill="url(#sh)"/></g>
+<g id="r100"><use href="#lead"/><use href="#dog" fill="#dcbc8c"/><g clip-path="url(#dc)" stroke-width="8"><path d="M-34-22V22" stroke="#7a3d1c"/><path d="M-16-22V22" stroke="#15181c"/><path d="M3-22V22" stroke="#f2d51f"/><path d="M34-22V22" stroke="#a87b1c"/></g><use href="#dog" fill="url(#sh)"/></g>
+<g id="r100b"><use href="#lead"/><use href="#dog" fill="#6db4e2"/><g clip-path="url(#dc)" stroke-width="7"><path d="M-36-22V22" stroke="#7a3d1c"/><path d="M-20-22V22" stroke="#15181c"/><path d="M-4-22V22" stroke="#15181c"/><path d="M12-22V22" stroke="#f07c12"/><path d="M36-22V22" stroke="#7a3d1c"/></g><use href="#dog" fill="url(#sh)"/></g>
 <g id="cap"><path d="M-12 40V112M12 40V88" stroke="#9aa1a9" stroke-width="4"/><rect x="-27" y="-45" width="54" height="88" rx="6" fill="#23272e"/><rect x="11" y="-45" width="16" height="88" rx="4" fill="#c9ced6"/><path d="M15-22H23M15 0H23M15 22H23" stroke="#23272e" stroke-width="4"/><text x="-8" y="3" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">10µF</text></g>
 <g id="led"><path d="M-12 40V88M12 40V112" stroke="#9aa1a9" stroke-width="4"/><path d="M-25 34V-15a25 25 0 0 1 50 0V34Z" style="fill:var(--dome);stroke:var(--edge)" stroke-width="2"/><path d="M-25 32H31V42H-25Z" style="fill:var(--rim);stroke:var(--edge)" stroke-width="2"/><path d="M-12 34V10L2 4V-6H-16V10M12 34V0H7" fill="none" style="stroke:var(--edge)" stroke-width="3"/></g>
 <g id="tr"><path d="M-20 28V106M0 28V106M20 28V106" stroke="#9aa1a9" stroke-width="4.5"/><path d="M-32 30V-24Q-32-34-22-34H22Q32-34 32-24V30Z" fill="#2b2e33"/><text y="-8" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">BC547</text><text y="10" font-size="10" fill="#fff" text-anchor="middle">flat face</text></g>
@@ -109,7 +113,7 @@ footer{background:none;color:inherit;padding:4mm 0 0;font-size:9pt}a,header a,fo
 <header><div class="w"><div>
 <p class="ml" lang="ml">മേക്കർ പൂച്ച</p>
 <h1>Build your Maker Poocha badge</h1>
-<p>Thirteen parts, seven steps, no code. Sort the parts by colour, solder the short ones first, and your cat will blink by the end.</p>
+<p>Thirteen parts, seven steps, no code. Sort the parts, follow the steps in order, and your cat will blink by the end.</p>
 <p>New to soldering? Start with the <a href="#solder">quick soldering lesson</a>.</p>
 <p class="row noprint"><a class="btn" href="#kit">Check your kit</a><a class="btn alt2" href="maker-poocha-assembly-guide.pdf">Printable PDF</a></p></div>
 <svg class="m" viewBox="0 0 40 40" role="img" aria-label="Front of the cat badge with two blinking eyes"><use href="#front"/><use href="#bled" transform="translate(13 15.6)"/><use href="#bled" transform="translate(27 15.6)"/><circle class="eye e1" cx="13" cy="15.6" r="2.2"/><circle class="eye e2" cx="27" cy="15.6" r="2.2"/></svg>
@@ -124,9 +128,9 @@ footer{background:none;color:inherit;padding:4mm 0 0;font-size:9pt}a,header a,fo
 <p>Tick each part as you find it.<span class="noprint"> Your ticks are saved on this device.</span></p>
 <ul class="kit">
 <li><label><svg viewBox="-34.6 -1 109.2 42"><use href="#front"/></svg><span><input type="checkbox" id="k0"> <b>1 × cat PCB</b><br><small>the badge itself</small></span></label></li>
-<li><label><svg viewBox="-130 -50 260 100"><use href="#r100"/></svg><span><input type="checkbox" id="k1"> <b>2 × 100 kΩ</b><br><small>green resistor: R1, R2</small></span></label></li>
-<li><label><svg viewBox="-130 -50 260 100"><use href="#r1k"/></svg><span><input type="checkbox" id="k2"> <b>2 × 1 kΩ</b><br><small>blue resistor: R3, R4</small></span></label></li>
-<li><label><svg viewBox="-130 -50 260 100"><use href="#r22"/></svg><span><input type="checkbox" id="k3"> <b>1 × 22 kΩ</b><br><small>tan resistor: R5</small></span></label></li>
+<li><label><svg viewBox="-130 -50 260 100"><use href="#r100"/></svg><span><input type="checkbox" id="k1"> <b>2 × 100 kΩ</b><br><small>R1, R2: brown, black, yellow</small></span></label></li>
+<li><label><svg viewBox="-130 -50 260 100"><use href="#r1k"/></svg><span><input type="checkbox" id="k2"> <b>2 × 1 kΩ</b><br><small>R3, R4: brown, black, red</small></span></label></li>
+<li><label><svg viewBox="-130 -50 260 100"><use href="#r22"/></svg><span><input type="checkbox" id="k3"> <b>1 × 22 kΩ</b><br><small>R5: red, red, orange</small></span></label></li>
 <li><label><svg viewBox="-208 -50 416 160"><use href="#cap"/></svg><span><input type="checkbox" id="k4"> <b>2 × 10 µF</b><br><small>capacitor: C1, C2</small></span></label></li>
 <li><label><svg viewBox="-208 -46 416 160"><use href="#tr"/></svg><span><input type="checkbox" id="k5"> <b>2 × BC547</b><br><small>transistor: Q1, Q2</small></span></label></li>
 <li><label><svg viewBox="-208 -46 416 160"><use href="#led"/></svg><span><input type="checkbox" id="k6"> <b>2 × LED</b><br><small>the eyes: green, red or blue</small></span></label></li>
@@ -142,15 +146,16 @@ footer{background:none;color:inherit;padding:4mm 0 0;font-size:9pt}a,header a,fo
 </div></section>
 
 <section id="resistors" style="background:var(--soft)"><div class="w">
-<h2>Find your resistors by body colour</h2>
-<p>Each value in this kit has a different body colour, so you can sort them without reading the stripes. Use the stripes to double-check.</p>
+<h2>Find your resistors by their stripes</h2>
+<p>Read the stripes, <b>not the body colour</b>. The body can be tan, blue or green, and any colour can be any value. Hold the resistor with the <b>gold stripe on the right</b>. With five stripes, put the one after the widest gap on the right. Then read from the left.</p>
 <div class="g g3" style="--soft:var(--bg)">
-<div class="card pic"><svg viewBox="-130 -52 260 118" role="img" aria-label="Green resistor with brown, black, yellow and gold stripes"><use href="#r100" y="-8"/><g font-size="11" font-weight="600" text-anchor="middle" fill="#14181d"><text x="-44" y="32">brown</text><text x="-16" y="47">black</text><text x="8" y="32">yellow</text><text x="38" y="47">gold</text></g></svg><div><p class="big">Green = 100 kΩ</p><p class="sub">Goes in R1 and R2 (you have 2)</p><p>Sets the blink speed. The stripes can look dark on the green body, so look for the yellow one.</p></div></div>
-<div class="card pic"><svg viewBox="-130 -52 260 118" role="img" aria-label="Blue resistor with brown, black, black, brown and brown stripes"><use href="#r1k" y="-8"/><g font-size="11" font-weight="600" text-anchor="middle" fill="#14181d"><text x="-48" y="32">brown</text><text x="-12" y="47">black, black</text><text x="30" y="32">brown, brown</text></g></svg><div><p class="big">Blue = 1 kΩ</p><p class="sub">Goes in R3 and R4 (you have 2)</p><p>Protects the LEDs. It has five thin stripes instead of four.</p></div></div>
-<div class="card pic"><svg viewBox="-130 -52 260 118" role="img" aria-label="Tan resistor with red, red, orange and gold stripes"><use href="#r22" y="-8"/><g font-size="11" font-weight="600" text-anchor="middle" fill="#14181d"><text x="-25" y="32">red, red</text><text x="3" y="47">orange</text><text x="38" y="32">gold</text></g></svg><div><p class="big">Tan = 22 kΩ</p><p class="sub">Goes in R5 (you have 1)</p><p>Keeps the circuit running in SYNC mode. This one is the biggest of the three.</p></div></div>
+<div class="card pic"><div class="two"><svg viewBox="-130 -28 260 56" role="img" aria-label="100 kΩ with four stripes"><use href="#r100"/></svg><p class="code"><span><i style="background:#7a3d1c"></i>brown</span><span><i style="background:#15181c"></i>black</span><span><i style="background:#f2d51f"></i>yellow</span><span><i style="background:#a87b1c"></i>gold</span></p><svg viewBox="-130 -28 260 56" role="img" aria-label="100 kΩ with five stripes"><use href="#r100b"/></svg><p class="code"><span><i style="background:#7a3d1c"></i>brown</span><span><i style="background:#15181c"></i>black</span><span><i style="background:#15181c"></i>black</span><span><i style="background:#f07c12"></i>orange</span><span><i style="background:#7a3d1c"></i>brown</span></p></div><div><p class="big">100 kΩ</p><p class="sub">Goes in R1 and R2 <span class="cnt">(you have 2)</span></p><p class="why">Sets the blink speed.</p></div></div>
+<div class="card pic"><div class="two"><svg viewBox="-130 -28 260 56" role="img" aria-label="1 kΩ with four stripes"><use href="#r1k"/></svg><p class="code"><span><i style="background:#7a3d1c"></i>brown</span><span><i style="background:#15181c"></i>black</span><span><i style="background:#c3201f"></i>red</span><span><i style="background:#a87b1c"></i>gold</span></p><svg viewBox="-130 -28 260 56" role="img" aria-label="1 kΩ with five stripes"><use href="#r1kb"/></svg><p class="code"><span><i style="background:#7a3d1c"></i>brown</span><span><i style="background:#15181c"></i>black</span><span><i style="background:#15181c"></i>black</span><span><i style="background:#7a3d1c"></i>brown</span><span><i style="background:#7a3d1c"></i>brown</span></p></div><div><p class="big">1 kΩ</p><p class="sub">Goes in R3 and R4 <span class="cnt">(you have 2)</span></p><p class="why">Protects the LEDs.</p></div></div>
+<div class="card pic"><div class="two"><svg viewBox="-130 -28 260 56" role="img" aria-label="22 kΩ with four stripes"><use href="#r22"/></svg><p class="code"><span><i style="background:#c3201f"></i>red</span><span><i style="background:#c3201f"></i>red</span><span><i style="background:#f07c12"></i>orange</span><span><i style="background:#a87b1c"></i>gold</span></p><svg viewBox="-130 -28 260 56" role="img" aria-label="22 kΩ with five stripes"><use href="#r22b"/></svg><p class="code"><span><i style="background:#c3201f"></i>red</span><span><i style="background:#c3201f"></i>red</span><span><i style="background:#15181c"></i>black</span><span><i style="background:#c3201f"></i>red</span><span><i style="background:#7a3d1c"></i>brown</span></p></div><div><p class="big">22 kΩ</p><p class="sub">Goes in R5 <span class="cnt">(you have 1)</span></p><p class="why">Keeps SYNC mode running.</p></div></div>
 </div>
-<p style="margin-top:20px"><b>Resistors have no direction.</b> Either leg can go in either hole.</p>
-<p>If your resistors look different, they may be from another batch. Ignore the body colour and go by the stripes, or measure them with a multimeter.</p>
+<div class="quick"><p><b>Four stripes? Check the 3rd:</b> yellow is 100 kΩ, red is 1 kΩ, orange is 22 kΩ.</p>
+<p><b>Five stripes? Check the 4th:</b> orange is 100 kΩ, brown is 1 kΩ, red is 22 kΩ.</p></div>
+<p>Not sure? Measure it with a multimeter before you solder. Once sorted, resistors have no direction: either leg can go in either hole.</p>
 </div></section>
 
 <section id="polarity" class="pb"><div class="w">
@@ -184,7 +189,7 @@ footer{background:none;color:inherit;padding:4mm 0 0;font-size:9pt}a,header a,fo
 
 <section id="build" class="pb"><div class="w">
 <h2>Build it in seven steps</h2>
-<p>You'll start with the flattest parts. Everything except the eyes goes in from the <b>back</b>, the side with the lion, and is soldered on the <b>front</b>. Pink marks what to add in each step.</p>
+<p>Follow the order: some joints are hard to reach later. Everything except the eyes goes in from the <b>back</b>, the side with the lion, and is soldered on the <b>front</b>. Pink marks what to add in each step.</p>
 
 <article class="step"><div><svg viewBox="2.5 3.5 14 8" style="border-radius:14px" role="img" aria-label="Solder jumper on the back, left ear, with one pair of pads bridged"><use href="#back"/><g class="mo-a"><ellipse cx="6.35" cy="7.6" rx="1.15" ry=".65" fill="#ced4db" stroke="#ff4f93" stroke-width=".2"/></g><g class="mo-s"><ellipse cx="7.65" cy="7.6" rx="1.15" ry=".65" fill="#ced4db" stroke="#ff4f93" stroke-width=".2"/></g></svg>
 <svg class="m" viewBox="8 9 24 12" style="border-radius:14px;margin-top:10px" aria-hidden="true"><use href="#front"/><circle class="eye e1" cx="13" cy="15.6" r="2.5"/><circle class="eye e2" cx="27" cy="15.6" r="2.5"/></svg></div>
@@ -193,49 +198,53 @@ footer{background:none;color:inherit;padding:4mm 0 0;font-size:9pt}a,header a,fo
 <p class="po"><b>ALT:</b> eyes take turns (shown in the picture). <b>SYNC:</b> eyes blink together.</p>
 <p class="mo-a"><b>For ALT:</b> find the three gold pads in the ear. Join the <b>middle</b> pad to the <b>left</b> pad, next to the word ALT, with a blob of solder.</p>
 <p class="mo-s"><b>For SYNC:</b> find the three gold pads in the ear. Join the <b>middle</b> pad to the <b>right</b> pad, above the word SYNC, with a blob of solder.</p>
+<p class="warn"><b>Important: don't skip this bridge.</b> The board comes with these pads open. Without the bridge, the <b>right eye never lights up</b>.</p>
+<p>Melt a little solder on the middle pad, then add more until it flows onto the pad next to it. Check that it's one solid blob.</p>
 <p class="note"><b>Join two pads only.</b> If all three are joined, the cat won't blink.</p>
 <label class="done"><input type="checkbox" id="s1"> Done</label></div></article>
 
-<article class="step"><div><svg viewBox="0 0 40 40" role="img" aria-label="Back of the board: green resistors in R1 and R2, blue in R3 and R4, tan in R5"><use href="#back"/><use href="#pR"/><g font-size="1.55" font-weight="700" fill="#fff" stroke="#b3124f" stroke-width=".75" paint-order="stroke" stroke-linejoin="round"><text x="39.2" y="12.6" text-anchor="end">R5 tan</text><text x="30.9" y="23" text-anchor="end">R3 blue</text><text x="39.6" y="32.8" text-anchor="end">R1 green</text><text x="9.2" y="23">R4 blue</text><text x=".5" y="32.8">R2 green</text></g></svg></div>
-<div><h3><span class="n">2</span>Add the five resistors</h3>
-<ul><li><b>Green</b> (100 kΩ) in <b>R1</b> and <b>R2</b>, near the outer edges</li><li><b>Blue</b> (1 kΩ) in <b>R3</b> and <b>R4</b>, just inside those</li><li><b>Tan</b> (22 kΩ) in <b>R5</b>, below the ear with the keyring hole</li></ul>
+<article class="step"><div><svg viewBox="0 0 40 40" role="img" aria-label="Front of the board with LEDs as eyes"><use href="#front"/><use href="#bled" transform="translate(13 15.6)"/><use href="#bled" transform="translate(27 15.6)"/><g fill="none" stroke="#ff4f93" stroke-width=".45"><circle cx="13" cy="15.6" r="3.6"/><circle cx="27" cy="15.6" r="3.6"/></g></svg>
+<div class="zoom"><figure><svg viewBox="8.5 11.6 9 8" role="img" aria-label="Left eye: long leg in the right hole"><use href="#front"/><circle cx="14.27" cy="15.6" r="1.1" fill="none" stroke="#ff4f93" stroke-width=".35"/></svg><figcaption>Left eye: long leg on the <b>right</b></figcaption></figure><figure><svg viewBox="22.5 11.6 9 8" role="img" aria-label="Right eye: long leg in the right hole"><use href="#front"/><circle cx="28.27" cy="15.6" r="1.1" fill="none" stroke="#ff4f93" stroke-width=".35"/></svg><figcaption>Right eye: long leg on the <b>right</b></figcaption></figure></div></div>
+<div><h3><span class="n">2</span>Solder the eyes before the other parts</h3>
+<p>The LEDs go on the <b>front</b>, with the cat's face toward you.</p>
+<p>In both eyes, the <b>long leg goes in the right-hand hole</b>, away from the short white line. The two LEDs face the same way.</p>
+<p>Solder them on the back, then snip the legs as short as you can.</p>
+<p class="note"><b>Do this before the transistors.</b> They sit right beside these joints, so it's hard to get the iron in afterwards.</p>
+<label class="done"><input type="checkbox" id="s6"> Done</label></div></article>
+
+<article class="step"><div><svg viewBox="0 0 40 40" role="img" aria-label="Back of the board: 100 k in R1 and R2, 1 k in R3 and R4, 22 k in R5"><use href="#back"/><use href="#pR"/><g font-size="1.55" font-weight="700" fill="#fff" stroke="#b3124f" stroke-width=".75" paint-order="stroke" stroke-linejoin="round"><text x="39.2" y="12.6" text-anchor="end">R5 22k</text><text x="30.9" y="23" text-anchor="end">R3 1k</text><text x="39.6" y="32.8" text-anchor="end">R1 100k</text><text x="9.2" y="23">R4 1k</text><text x=".5" y="32.8">R2 100k</text></g></svg></div>
+<div><h3><span class="n">3</span>Add the five resistors</h3>
+<ul><li><b>100 kΩ</b> in <b>R1</b> and <b>R2</b>, near the outer edges</li><li><b>1 kΩ</b> in <b>R3</b> and <b>R4</b>, just inside those</li><li><b>22 kΩ</b> in <b>R5</b>, below the ear with the keyring hole</li></ul>
+<p><a href="#resistors">Check the stripes</a> of each one before you solder it.</p>
 <p>Bend both legs down right beside the body, push them in from the back, and solder on the front. They fit either way round.</p>
-<p>If the tan one is too long to lie flat, stand it on one end and fold the other leg down.</p>
+<p>If one is too long to lie flat, stand it on one end and fold the other leg down.</p>
 <label class="done"><input type="checkbox" id="s2"> Done</label></div></article>
 
 <article class="step"><div><svg viewBox="0 0 40 40" role="img" aria-label="Back of the board with capacitors in C1 and C2"><use href="#back"/><use href="#pR"/><use href="#pC"/><g fill="none" stroke="#ff4f93" stroke-width=".45"><circle cx="7.5" cy="32.8" r="2.9"/><circle cx="32.5" cy="32.8" r="2.9"/></g></svg>
 <div class="zoom"><figure><svg viewBox="3 28 9 9" role="img" aria-label="C2: plus is the upper hole"><use href="#back"/><g fill="none" stroke="#ff4f93" stroke-width=".35"><circle cx="7.5" cy="32.05" r=".72"/></g></svg><figcaption><b>C2:</b> long leg in the <b>upper</b> hole</figcaption></figure><figure><svg viewBox="28 28 9 9" role="img" aria-label="C1: plus is the lower hole"><use href="#back"/><g fill="none" stroke="#ff4f93" stroke-width=".35"><circle cx="32.5" cy="33.55" r=".72"/></g></svg><figcaption><b>C1:</b> long leg in the <b>lower</b> hole</figcaption></figure></div></div>
-<div><h3><span class="n">3</span>Add the two capacitors</h3>
+<div><h3><span class="n">4</span>Add the two capacitors</h3>
 <p>The <b>long leg</b> goes in the hole next to the white <b>+</b>. The pale stripe faces the filled white curve.</p>
 <p class="note"><b>C1 and C2 face opposite ways.</b> C2's + is at the top and C1's + is at the bottom. Check each one before you solder.</p>
 <p>The two holes are very close together, so use only a little solder and make sure the joints don't touch.</p>
 <label class="done"><input type="checkbox" id="s3"> Done</label></div></article>
 
 <article class="step"><div><svg viewBox="0 0 40 40" role="img" aria-label="Back of the board with transistors in Q1 and Q2, flat faces toward the middle"><use href="#back"/><use href="#pR"/><use href="#pC"/><use href="#pQ"/><g fill="none" stroke="#ff4f93" stroke-width=".45"><circle cx="30.8" cy="15.45" r="3.4"/><circle cx="9.2" cy="15.45" r="3.4"/></g><g stroke="#ff4f93" stroke-width=".5" fill="#ff4f93"><path d="M24 19.4L28 17.6M16 19.4L12 17.6"/><path d="M27.5 16.9L29 17.15L28.1 18.4ZM12.5 16.9L11 17.15L11.9 18.4Z" stroke="none"/></g><text x="20" y="20.1" font-size="1.5" font-weight="700" fill="#fff" stroke="#b3124f" stroke-width=".7" paint-order="stroke" text-anchor="middle">flat faces</text></svg></div>
-<div><h3><span class="n">4</span>Add the two transistors</h3>
+<div><h3><span class="n">5</span>Add the two transistors</h3>
 <p>Turn each one so its <b>flat face lines up with the white line</b>. Both flat faces point to the middle of the cat.</p>
 <p>Spread the three legs gently to match the holes. Leave a few millimetres of leg showing; don't force the body down to the board.</p>
-<p>Solder one leg, let it cool, then do the next. Transistors don't like long heating.</p>
+<p>Solder one leg, let it cool, then do the next. These joints are next to the LEDs on the front, so keep the iron off the plastic.</p>
 <label class="done"><input type="checkbox" id="s4"> Done</label></div></article>
 
 <article class="step"><div><svg viewBox="0 0 40 40" role="img" aria-label="Back of the board with the slide switch at the top centre"><use href="#back"/><use href="#pR"/><use href="#pC"/><use href="#pQ"/><use href="#pS"/><rect x="14.9" y="8.8" width="10.2" height="5.4" rx="1" fill="none" stroke="#ff4f93" stroke-width=".45"/></svg></div>
-<div><h3><span class="n">5</span>Add the switch</h3>
+<div><h3><span class="n">6</span>Add the switch</h3>
 <p>Put the slide switch in <b>SW1</b>, between the ears. It fits either way round.</p>
 <p>Solder one leg first, check that the switch sits straight, then solder the other two.</p>
 <label class="done"><input type="checkbox" id="s5"> Done</label></div></article>
 
-<article class="step"><div><svg viewBox="0 0 40 40" role="img" aria-label="Front of the board with LEDs as eyes"><use href="#front"/><use href="#bled" transform="translate(13 15.6)"/><use href="#bled" transform="translate(27 15.6)"/><g fill="none" stroke="#ff4f93" stroke-width=".45"><circle cx="13" cy="15.6" r="3.6"/><circle cx="27" cy="15.6" r="3.6"/></g></svg>
-<div class="zoom"><figure><svg viewBox="8.5 11.6 9 8" role="img" aria-label="Left eye: long leg in the right hole"><use href="#front"/><circle cx="14.27" cy="15.6" r="1.1" fill="none" stroke="#ff4f93" stroke-width=".35"/></svg><figcaption>Left eye: long leg on the <b>right</b></figcaption></figure><figure><svg viewBox="22.5 11.6 9 8" role="img" aria-label="Right eye: long leg in the right hole"><use href="#front"/><circle cx="28.27" cy="15.6" r="1.1" fill="none" stroke="#ff4f93" stroke-width=".35"/></svg><figcaption>Right eye: long leg on the <b>right</b></figcaption></figure></div></div>
-<div><h3><span class="n">6</span>Flip it over and add the eyes</h3>
-<p>The LEDs go on the <b>front</b>, with the cat's face toward you.</p>
-<p>In both eyes, the <b>long leg goes in the right-hand hole</b>, away from the short white line. The two LEDs face the same way.</p>
-<p>Solder them on the back, then snip the legs as short as you can. The battery holder sits close by.</p>
-<label class="done"><input type="checkbox" id="s6"> Done</label></div></article>
-
 <article class="step"><div><svg viewBox="0 0 40 40" role="img" aria-label="Back of the finished board with the battery holder in the centre"><use href="#back"/><use href="#pR"/><use href="#pC"/><use href="#pQ"/><use href="#pS"/><use href="#pB"/><circle cx="20" cy="24.7" r="10.7" fill="none" stroke="#ff4f93" stroke-width=".45"/><g font-weight="700" text-anchor="middle" font-size="1.7" fill="#14181d"><text x="20" y="18.6" font-size="2.6">+</text><text x="20" y="25.2">+ side faces you</text><text x="20" y="33" font-size="2.6">−</text></g></svg></div>
 <div><h3><span class="n">7</span>Add the battery holder and switch on</h3>
 <p>The holder's <b>+</b> pin goes in the <b>top</b> hole, just below the switch. Its <b>−</b> pin goes in the bottom hole, above the label BT1. Solder both on the front.</p>
-<p>Before you add the battery, check that no two joints are touching.</p>
+<p>Before you add the battery, check that the <b>solder bridge from step 1</b> is there and that no two other joints are touching.</p>
 <p>Slide in the CR2032 with its <b>+ side facing you</b>. Looking at the back, push the switch to the <b>left</b>. Your cat should start blinking.</p>
 <label class="done"><input type="checkbox" id="s7"> Done</label></div></article>
 <p id="yay" hidden class="note" style="font-size:20px"><b>Your poocha is alive!</b> Next, print a case for it, then sign it and share it.</p>
@@ -276,10 +285,11 @@ footer{background:none;color:inherit;padding:4mm 0 0;font-size:9pt}a,header a,fo
 <p>Switch off and take the battery out before you touch up any joint.</p>
 <dl>
 <div><dt>Nothing lights up</dt><dd>Try the switch the other way. Check that the battery's + side faces you and the holder's + pin is at the top. Then reheat the switch and holder joints.</dd></div>
-<div><dt>One eye stays dark</dt><dd>That LED is probably backwards. Its long leg should be in the right-hand hole. If it's the right eye, also check the solder blob from step 1.</dd></div>
+<div><dt>The right eye stays dark</dt><dd>Check the solder bridge from step 1 first. Without it, this eye isn't connected. Then check that the LED's long leg is in the right-hand hole.</dd></div>
+<div><dt>The left eye stays dark</dt><dd>That LED is probably backwards. Its long leg should be in the right-hand hole.</dd></div>
 <div><dt>Blue eyes are dim or don't blink</dt><dd>Blue LEDs need almost the full 3 V. Try a fresh battery first. If that doesn't help, change both LEDs to green or red.</dd></div>
 <div><dt>Eyes stay lit and don't blink</dt><dd>Check that only two pads are joined in step 1. Then check the + leg of C1 and C2, and the flat faces of Q1 and Q2.</dd></div>
-<div><dt>It blinks far too fast or too slow</dt><dd>A resistor may be in the wrong place. R1 and R2 must be the green ones.</dd></div>
+<div><dt>It blinks far too fast or too slow</dt><dd>A resistor may be in the wrong place. R1 and R2 must be 100 kΩ. Check their stripes.</dd></div>
 <div><dt>Eyes are lit for different lengths of time</dt><dd>That's normal. In ALT mode, one eye is lit for about 0.4 seconds and the other for about 0.7.</dd></div>
 </dl></div>
 <div><h2>Battery safety</h2>
