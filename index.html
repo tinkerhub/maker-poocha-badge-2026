@@ -41,7 +41,7 @@ input{accent-color:#1b7f35;width:22px;height:22px;margin:0;flex:none;vertical-al
 .step{display:grid;grid-template-columns:minmax(0,460px) 1fr;gap:34px;align-items:center;padding:34px 0;border-top:2px solid var(--line)}
 .step .n{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--gold);color:#0c2046;font:800 23px/1 "Baloo Chettan 2",system-ui;margin-right:10px}
 .step h3{font-size:28px}.step svg{background:light-dark(transparent,#ccd5ea);border-radius:14px}.done{display:inline-flex;gap:10px;align-items:center;font-weight:700;background:var(--soft);padding:11px 18px 11px 13px;border-radius:99px;cursor:pointer}
-.sign{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:34px;align-items:center}.sign svg{background:light-dark(transparent,#ccd5ea)}.sign li{margin-bottom:.5em}.tag{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font:800 32px/1.2 "Baloo Chettan 2",system-ui}.tag .btn{border:0;font:700 16px/1.4 system-ui;cursor:pointer}.soc{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.soc li{margin:0}.soc a{display:block;background:var(--soft);border-radius:12px;padding:11px 15px;color:inherit;text-decoration:none;overflow-wrap:anywhere}.soc b{display:block}
+.sign{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:34px;align-items:center}.sign svg{background:light-dark(transparent,#ccd5ea)}.sign li{margin-bottom:.5em}.tag{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font:800 32px/1.2 "Baloo Chettan 2",system-ui}.tag .btn{border:0;font:700 16px/1.4 system-ui;cursor:pointer}.soc{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.soc li{margin:0;background:var(--soft);border-radius:12px;padding:11px 15px 5px}.soc a{display:block;width:fit-content;padding:7px 0;overflow-wrap:anywhere}.soc b{display:block}
 .zoom{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.zoom svg{border-radius:12px}figure{margin:0}figcaption{font-size:15px;margin-top:6px}
 .note{background:var(--warn);border-radius:12px;padding:13px 16px}.mode{display:flex;flex-wrap:wrap;gap:10px;border:0;padding:0;margin:0 0 1em}
 .mode label{display:flex;gap:9px;align-items:center;background:var(--soft);border-radius:12px;padding:11px 15px;font-weight:650;cursor:pointer}
@@ -71,7 +71,7 @@ header{background:none}header .w{grid-template-columns:1fr 44mm 27mm;gap:6mm;pad
 .step .n{width:8mm;height:8mm;font-size:13pt;margin-right:2mm}.done{background:none;padding:0}.note{padding:2mm 3.5mm}
 .alt .step p.mo-a,.alt .step p.mo-s,.sync .step p.mo-a,.sync .step p.mo-s{display:block}.sync g.mo-a{display:block}.sync g.mo-s{display:none}
 .eye{animation:none!important;fill:var(--dome)!important}
-#yay{display:block!important}.pb{break-before:page}.sign{grid-template-columns:62mm 1fr;gap:7mm;break-inside:avoid}.tag{font-size:17pt;margin:0 0 2mm}.soc{gap:2mm;margin:0}.soc a{padding:1.5mm 3mm}#finish{padding-top:7mm}input{width:4.5mm;height:4.5mm}
+#yay{display:block!important}.pb{break-before:page}.sign{grid-template-columns:62mm 1fr;gap:7mm;break-inside:avoid}.tag{font-size:17pt;margin:0 0 2mm}.soc{gap:2mm;margin:0}.soc li{padding:1.5mm 3mm}.soc a{padding:0;text-decoration:none}#finish{padding-top:7mm}input{width:4.5mm;height:4.5mm}
 .cases{grid-template-columns:1fr 1fr 27mm!important}.cases img{height:46mm;object-fit:contain;background:#f4f0e9}#case>.w>p{margin:2mm 0!important}#fix>.w{grid-template-columns:1fr}#fix .w>div:last-child{order:-1}dl{columns:2;column-gap:8mm;margin:0}dl>div{display:block}
 footer{background:none;color:inherit;padding:4mm 0 0;font-size:9pt}a,header a,footer a{color:inherit}dt{font-size:11pt}dd{margin-bottom:2.5mm}
 }
@@ -260,14 +260,14 @@ footer{background:none;color:inherit;padding:4mm 0 0;font-size:9pt}a,header a,fo
 <ol>
 <li><b>Sign it.</b> Write your name or signature in the <b>NAME</b> box with a fine permanent marker. Let the ink dry. If you printed the back cover, sign before you fit it.</li>
 <li><b>Take photos.</b> Get the front with the eyes lit and the signed back. A short video shows the blinking best.</li>
-<li><b>Share it.</b> Post on Instagram, Facebook, X or LinkedIn, tag us and add <b>#makerpoocha</b>.</li>
+<li><b>Share it.</b> Post on Instagram, Facebook, X or LinkedIn, tag us and our PCB sponsor Lion Circuits, and add <b>#makerpoocha</b>.</li>
 </ol>
 <p class="tag">#makerpoocha <button class="btn noprint" type="button" id="copy">Copy hashtag</button></p>
 <ul class="soc">
-<li><a href="https://www.instagram.com/tinkerspace.kochi/"><b>Instagram</b> @tinkerspace.kochi</a></li>
-<li><a href="https://www.facebook.com/tinkerhub"><b>Facebook</b> TinkerHub</a></li>
-<li><a href="https://x.com/tinker_space"><b>X (Twitter)</b> @tinker_space</a></li>
-<li><a href="https://www.linkedin.com/company/tinkerhub/"><b>LinkedIn</b> TinkerHub</a></li>
+<li><b>Instagram</b><a href="https://www.instagram.com/tinkerspace.kochi/">@tinkerspace.kochi</a><a href="https://www.instagram.com/lioncircuits/">@lioncircuits</a></li>
+<li><b>Facebook</b><a href="https://www.facebook.com/tinkerhub">TinkerHub</a><a href="https://www.facebook.com/lioncircuits/">Lion Circuits</a></li>
+<li><b>X (Twitter)</b><a href="https://x.com/tinker_space">@tinker_space</a><a href="https://x.com/LionCircuits">@LionCircuits</a></li>
+<li><b>LinkedIn</b><a href="https://www.linkedin.com/company/tinkerhub/">TinkerHub</a><a href="https://www.linkedin.com/company/lioncircuits/">Lion Circuits</a></li>
 </ul>
 </div></div></div></section>
 
