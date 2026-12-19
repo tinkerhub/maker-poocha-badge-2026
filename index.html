@@ -41,6 +41,7 @@ input{accent-color:#1b7f35;width:22px;height:22px;margin:0;flex:none;vertical-al
 .step{display:grid;grid-template-columns:minmax(0,460px) 1fr;gap:34px;align-items:center;padding:34px 0;border-top:2px solid var(--line)}
 .step .n{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--gold);color:#0c2046;font:800 23px/1 "Baloo Chettan 2",system-ui;margin-right:10px}
 .step h3{font-size:28px}.step svg{background:light-dark(transparent,#ccd5ea);border-radius:14px}.done{display:inline-flex;gap:10px;align-items:center;font-weight:700;background:var(--soft);padding:11px 18px 11px 13px;border-radius:99px;cursor:pointer}
+.sign{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:34px;align-items:center}.sign svg{background:light-dark(transparent,#ccd5ea)}.sign li{margin-bottom:.5em}.tag{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font:800 32px/1.2 "Baloo Chettan 2",system-ui}.tag .btn{border:0;font:700 16px/1.4 system-ui;cursor:pointer}.soc{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.soc li{margin:0}.soc a{display:block;background:var(--soft);border-radius:12px;padding:11px 15px;color:inherit;text-decoration:none;overflow-wrap:anywhere}.soc b{display:block}
 .zoom{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.zoom svg{border-radius:12px}figure{margin:0}figcaption{font-size:15px;margin-top:6px}
 .note{background:var(--warn);border-radius:12px;padding:13px 16px}.mode{display:flex;flex-wrap:wrap;gap:10px;border:0;padding:0;margin:0 0 1em}
 .mode label{display:flex;gap:9px;align-items:center;background:var(--soft);border-radius:12px;padding:11px 15px;font-weight:650;cursor:pointer}
@@ -51,7 +52,7 @@ dt{font-weight:700;font-size:18px}dd{margin:2px 0 16px}
 .mo-a,.mo-s{display:none}.alt .mo-a,.sync .mo-s{display:block}
 footer{background:var(--navy);color:#fbfaf4;padding:32px 0}footer a{color:#f3cd78}
 .row{display:flex;flex-wrap:wrap;gap:10px}.btn.alt2{background:none;color:#0c2046!important;box-shadow:inset 0 0 0 2px #0c2046}.cases{align-items:start}.cases img{border-radius:14px 14px 0 0}.cases .btn{margin-top:4px}
-@media screen and (max-width:820px){header .w,.step,.g3,.g2{grid-template-columns:minmax(0,1fr)}.kit{grid-template-columns:1fr 1fr}.kit li:first-child{grid-column:1/-1}.pick{grid-template-columns:minmax(0,1fr)}.pick svg{max-width:300px}header svg{max-width:300px}section{padding:38px 0}.step{gap:18px}.step>div:first-child{max-width:460px}}
+@media screen and (max-width:820px){header .w,.step,.sign,.g3,.g2{grid-template-columns:minmax(0,1fr)}.kit{grid-template-columns:1fr 1fr}.kit li:first-child{grid-column:1/-1}.soc{grid-template-columns:minmax(0,1fr)}.pick{grid-template-columns:minmax(0,1fr)}.pick svg{max-width:300px}header svg{max-width:300px}section{padding:38px 0}.step{gap:18px}.step>div:first-child{max-width:460px}}
 @media(prefers-reduced-motion:reduce){.m .eye{animation:none}html{scroll-behavior:auto}}
 .po{display:none}
 @page{size:A4;margin:11mm 12mm}
@@ -70,7 +71,7 @@ header{background:none}header .w{grid-template-columns:1fr 44mm 27mm;gap:6mm;pad
 .step .n{width:8mm;height:8mm;font-size:13pt;margin-right:2mm}.done{background:none;padding:0}.note{padding:2mm 3.5mm}
 .alt .step p.mo-a,.alt .step p.mo-s,.sync .step p.mo-a,.sync .step p.mo-s{display:block}.sync g.mo-a{display:block}.sync g.mo-s{display:none}
 .eye{animation:none!important;fill:var(--dome)!important}
-#yay{display:block!important}.pb{break-before:page}input{width:4.5mm;height:4.5mm}
+#yay{display:block!important}.pb{break-before:page}.sign{grid-template-columns:62mm 1fr;gap:7mm;break-inside:avoid}.tag{font-size:17pt;margin:0 0 2mm}.soc{gap:2mm;margin:0}.soc a{padding:1.5mm 3mm}#finish{padding-top:7mm}input{width:4.5mm;height:4.5mm}
 .cases{grid-template-columns:1fr 1fr 27mm!important}.cases img{height:46mm;object-fit:contain;background:#f4f0e9}#case>.w>p{margin:2mm 0!important}#fix>.w{grid-template-columns:1fr}#fix .w>div:last-child{order:-1}dl{columns:2;column-gap:8mm;margin:0}dl>div{display:block}
 footer{background:none;color:inherit;padding:4mm 0 0;font-size:9pt}a,header a,footer a{color:inherit}dt{font-size:11pt}dd{margin-bottom:2.5mm}
 }
@@ -115,7 +116,7 @@ footer{background:none;color:inherit;padding:4mm 0 0;font-size:9pt}a,header a,fo
 <div class="po"><svg viewBox="0 0 41 41" class="qr" role="img" aria-label="QR code for the online guide"><path fill="#fff" d="M0 0h41v41h-41z"/><path class="qrline" stroke="#0c2046" d="M4 4.5h7m2 0h1m1 0h1m4 0h1m1 0h6m2 0h7m-33 1h1m5 0h1m2 0h1m1 0h2m2 0h2m1 0h1m3 0h1m3 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h4m2 0h3m1 0h1m1 0h3m3 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h5m5 0h1m3 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m3 0h1m1 0h5m2 0h1m1 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h2m2 0h1m5 0h1m1 0h1m3 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h1m1 0h1m3 0h1m1 0h1m1 0h4m-22 1h1m1 0h5m3 0h5m2 0h1m1 0h2m1 0h1m1 0h1m1 0h5m-31 1h2m1 0h1m1 0h1m3 0h2m1 0h2m2 0h2m1 0h3m1 0h1m2 0h2m1 0h2m1 0h1m-30 1h1m1 0h3m1 0h1m2 0h6m2 0h3m3 0h1m1 0h1m1 0h1m-30 1h3m1 0h1m2 0h6m2 0h3m2 0h4m3 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m3 0h1m3 0h1m1 0h1m2 0h1m3 0h3m1 0h3m-26 1h2m2 0h2m5 0h1m2 0h2m3 0h1m2 0h1m2 0h1m1 0h2m-33 1h2m1 0h2m1 0h2m3 0h1m1 0h1m1 0h2m4 0h1m3 0h2m1 0h4m-32 1h4m1 0h1m1 0h1m2 0h2m1 0h1m1 0h1m3 0h3m2 0h4m1 0h2m-31 1h2m2 0h3m1 0h2m1 0h2m1 0h2m1 0h1m4 0h1m1 0h2m1 0h3m2 0h1m-33 1h2m1 0h3m1 0h1m4 0h3m3 0h3m1 0h2m1 0h3m1 0h4m-33 1h1m1 0h1m3 0h1m2 0h2m1 0h1m1 0h3m1 0h1m1 0h3m1 0h1m2 0h2m1 0h2m-28 1h1m4 0h1m1 0h1m1 0h1m2 0h1m2 0h5m1 0h1m1 0h5m-31 1h2m3 0h2m1 0h1m4 0h1m3 0h1m1 0h1m2 0h2m2 0h3m1 0h1m-32 1h3m5 0h2m2 0h1m1 0h3m2 0h1m1 0h3m2 0h1m3 0h1m1 0h1m-33 1h1m1 0h1m1 0h3m5 0h2m3 0h2m2 0h2m1 0h2m2 0h1m1 0h2m-32 1h1m1 0h1m1 0h2m3 0h2m2 0h2m1 0h1m1 0h2m1 0h4m3 0h3m-31 1h1m1 0h1m2 0h2m2 0h2m1 0h1m1 0h1m2 0h2m3 0h1m1 0h5m2 0h1m-24 1h1m3 0h2m2 0h6m2 0h1m3 0h1m1 0h1m1 0h1m-33 1h7m4 0h1m2 0h4m5 0h2m1 0h1m1 0h1m1 0h2m-32 1h1m5 0h1m1 0h4m1 0h3m1 0h5m1 0h2m3 0h5m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m2 0h2m3 0h6m2 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h2m2 0h2m1 0h3m1 0h5m2 0h2m1 0h2m-33 1h1m1 0h3m1 0h1m1 0h4m1 0h1m1 0h3m8 0h2m1 0h1m-30 1h1m5 0h1m5 0h1m2 0h1m2 0h1m2 0h1m3 0h2m1 0h3m-31 1h7m1 0h2m1 0h2m1 0h2m1 0h1m5 0h3m1 0h1m3 0h1"/></svg><small>Online guide</small></div>
 </div></header>
 
-<nav aria-label="Guide sections"><div class="w"><a href="#kit">Kit</a><a href="#resistors">Resistors</a><a href="#polarity">Polarity</a><a href="#solder">Soldering</a><a href="#build">Build</a><a href="#case">3D case</a><a href="#fix">Fix it</a><b id="prog" aria-live="polite">0 of 7 done</b></div></nav>
+<nav aria-label="Guide sections"><div class="w"><a href="#kit">Kit</a><a href="#resistors">Resistors</a><a href="#polarity">Polarity</a><a href="#solder">Soldering</a><a href="#build">Build</a><a href="#case">3D case</a><a href="#finish">Share</a><a href="#fix">Fix it</a><b id="prog" aria-live="polite">0 of 7 done</b></div></nav>
 
 <main>
 <section id="kit"><div class="w">
@@ -237,11 +238,11 @@ footer{background:none;color:inherit;padding:4mm 0 0;font-size:9pt}a,header a,fo
 <p>Before you add the battery, check that no two joints are touching.</p>
 <p>Slide in the CR2032 with its <b>+ side facing you</b>. Looking at the back, push the switch to the <b>left</b>. Your cat should start blinking.</p>
 <label class="done"><input type="checkbox" id="s7"> Done</label></div></article>
-<p id="yay" hidden class="note" style="font-size:20px"><b>Your poocha is alive!</b> Write your initials in the NAME box on the back and thread a keyring through the ear.</p>
+<p id="yay" hidden class="note" style="font-size:20px"><b>Your poocha is alive!</b> Next, print a case for it, then sign it and share it.</p>
 </div></section>
 
 <section id="case" class="pb"><div class="w">
-<h2>Last step: print a 3D case</h2>
+<h2>Print a 3D case</h2>
 <p>Your badge works without one, but a case makes it a desk cat or a keychain. Take one of these files to the <b>3D printing station</b> and ask to print it.</p>
 <div class="g g2 cases">
 <div class="card pic"><img src="images/case-hero.png" loading="lazy" width="1400" height="1100" alt="Badge standing in a yellow printed cat body"><div><h3>Cat body (desk stand)</h3><p>The badge slides into the slot on top and becomes the head. Print it standing on its flat base, slot facing up.</p><p class="noprint"><a class="btn" href="https://github.com/tinkerhub/maker-poocha-badge-2026/raw/main/hardware/case/maker-poocha-body.stl">Download body STL</a></p><p class="po"><small>File: maker-poocha-body.stl</small></p></div></div>
@@ -251,7 +252,26 @@ footer{background:none;color:inherit;padding:4mm 0 0;font-size:9pt}a,header a,fo
 <p style="margin-top:18px"><b>Print settings:</b> PLA, 0.2 mm layers, no supports.</p>
 </div></section>
 
-<section id="fix" style="background:var(--soft)"><div class="w g g2"><div>
+<section id="finish"><div class="w">
+<h2>Last step: sign it and share it</h2>
+<div class="sign">
+<figure><svg viewBox="0 11.5 15 12" style="border-radius:14px" role="img" aria-label="The white NAME box on the back of the badge, with a name written in it"><use href="#back"/><use href="#pQ"/><rect x="2.9" y="13.7" width="4" height="8.8" rx=".7" fill="none" stroke="#ff4f93" stroke-width=".3"/><text transform="translate(5.45 18.1) rotate(-90)" text-anchor="middle" font-size="1.65" fill="#14181d" style="font-family:Chilanka,cursive">Your name</text></svg><figcaption>The white NAME box is on the back, below the ALT/SYNC ear.</figcaption></figure>
+<div>
+<ol>
+<li><b>Sign it.</b> Write your name or signature in the <b>NAME</b> box with a fine permanent marker. Let the ink dry. If you printed the back cover, sign before you fit it.</li>
+<li><b>Take photos.</b> Get the front with the eyes lit and the signed back. A short video shows the blinking best.</li>
+<li><b>Share it.</b> Post on Instagram, Facebook, X or LinkedIn, tag us and add <b>#makerpoocha</b>.</li>
+</ol>
+<p class="tag">#makerpoocha <button class="btn noprint" type="button" id="copy">Copy hashtag</button></p>
+<ul class="soc">
+<li><a href="https://www.instagram.com/tinkerspace.kochi/"><b>Instagram</b> @tinkerspace.kochi</a></li>
+<li><a href="https://www.facebook.com/tinkerhub"><b>Facebook</b> TinkerHub</a></li>
+<li><a href="https://x.com/tinker_space"><b>X (Twitter)</b> @tinker_space</a></li>
+<li><a href="https://www.linkedin.com/company/tinkerhub/"><b>LinkedIn</b> TinkerHub</a></li>
+</ul>
+</div></div></div></section>
+
+<section id="fix" class="pb" style="background:var(--soft)"><div class="w g g2"><div>
 <h2>Not blinking?</h2>
 <p>Switch off and take the battery out before you touch up any joint.</p>
 <dl>
@@ -285,6 +305,11 @@ footer{background:none;color:inherit;padding:4mm 0 0;font-size:9pt}a,header a,fo
   };
   inputs.forEach(i=>{if(i.id in saved)i.checked=saved[i.id]});
   addEventListener('change',()=>{draw();try{localStorage.setItem(KEY,JSON.stringify(Object.fromEntries(inputs.map(i=>[i.id,i.checked]))))}catch{}});
+  $('copy').onclick=async e=>{
+    try{await navigator.clipboard.writeText('#makerpoocha');e.target.textContent='Copied'}
+    catch{e.target.textContent='Press and hold the tag to copy'}
+    setTimeout(()=>e.target.textContent='Copy hashtag',2500);
+  };
   draw();
 }
 </script>
