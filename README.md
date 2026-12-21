@@ -293,7 +293,7 @@ Found a mistake, built one, or made your own version? Open an issue or a pull re
 ## Credits
 
 - PCBs sponsored by [Lion Circuits](https://www.lioncircuits.com/)
-- Designed by Salman Faris ([salmanfarisvp.com](https://salmanfarisvp.com), [@salmanfarisvp](https://github.com/salmanfarisvp) on GitHub)
+- Designed by [Salman Faris](https://salmanfarisvp.com)
 - Curated by the 2026 PCB Badge team: Jasim, Shaan and Saheen
 - Made for the TinkerSpace Space Carnival, Kochi
 - Circuit checked in the [Falstad circuit simulator](https://www.falstad.com/circuit/)
