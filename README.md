@@ -292,9 +292,10 @@ Found a mistake, built one, or made your own version? Open an issue or a pull re
 
 ## Credits
 
+- PCBs sponsored by [Lion Circuits](https://www.lioncircuits.com/)
 - Designed by Salman Faris ([salmanfarisvp.com](https://salmanfarisvp.com), [@salmanfarisvp](https://github.com/salmanfarisvp) on GitHub)
+- Curated by the 2026 PCB Badge team: Jasim, Shaan and Saheen
 - Made for the TinkerSpace Space Carnival, Kochi
-- PCBs by Lion Circuits
 - Circuit checked in the [Falstad circuit simulator](https://www.falstad.com/circuit/)
 - The title's hand-lettered style is based on the [Chilanka](https://gitlab.com/smc/fonts/chilanka) Malayalam font (SIL Open Font License) by the Swathanthra Malayalam Computing (SMC) community
 - The TinkerSpace and Lion Circuits names and logos belong to their owners
