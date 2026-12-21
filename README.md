@@ -277,12 +277,12 @@ The renders use the board's real outline and silkscreen with simple models of th
   <img src="docs/images/keychain-loop.png" alt="Front and back of the empty cover, with a split ring on the loop between the ears" width="70%">
 </p>
 
-- **Size:** 43 × 46 × 16.7 mm including the keyring loop, about 5 cm³ of plastic. There's 12.9 mm of room behind the board, enough for standard 11 mm tall capacitors standing upright. Keep every part under 12.5 mm, measured from the board.
-- **Fitting it:** press the badge into the cover. Eight small lips (0.55 mm) hook over the front edge, at places with no silkscreen or solder joints, so the artwork stays fully visible.
+- **Size:** 44 × 46 × 18.7 mm including the keyring loop, about 6.5 cm³ of plastic. There's 14.9 mm of room behind the board, enough for standard 11 mm tall capacitors standing upright. Keep every part under 14.5 mm, measured from the board.
+- **Fitting it:** press the badge into the cover. Eight small clips hook 0.4 mm over the front edge, at places with no silkscreen or solder joints, so the artwork stays fully visible. Each clip has a sloped top, so the board slides in and clicks into place.
 - **Keychain:** clip an ordinary split ring onto the loop between the ears. The loop is 3 mm thick with a 5 mm hole, and rings of 20 to 30 mm clear the ears. The ring doesn't go through the board, so the lips alone hold the badge in.
 - **Extra lock (optional):** the hollow post behind the left ear still lines up with the board's 4.6 mm ring. Thread a thin cord or zip tie through both if the badge feels loose.
 - **Switch:** a window in the back lines up with the slide switch. Push the lever with a fingernail or a toothpick.
-- **Printing:** print it floor-down, with the open side up. PLA at 0.2 mm layers; no supports needed. The opening is 0.2 mm larger than the board all round. If it's loose, print at 99.5 %.
+- **Printing:** print it floor-down, with the open side up. PLA at 0.2 mm layers; no supports needed. The opening is 0.35 mm larger than the board all round, 0.55 mm at the ear tips, and 1 mm along the bottom edge, so small tabs left over from the PCB panel don't get in the way. If it's loose, print at 99.5 %.
 - **Battery:** to change the coin cell, pop the badge out (remove the cord or zip tie first, if you used one).
 - **The stand:** take the badge out of the cover to put it in the cat body.
 
